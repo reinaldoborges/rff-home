@@ -2,22 +2,30 @@
 
 How engineering skills should consume this repo's domain documentation.
 
-## Before exploring, read these
+## Before domain work, read these
 
-- `GLOSSARY.md` at the repo root, or `GLOSSARY-MAP.md` if it exists.
-- `docs/adr/` for ADRs touching the area being explored.
+- Always read the root `GLOSSARY.md` and the relevant ADRs in `docs/adr/`.
+- For product or domain-model work, use the topic pages linked from
+  `docs/architecture.md`; load only the pages that match the area.
+- For host workflow, transition, retry, or runtime work, read
+  `docs/agents/fsm-runtime.md` and its linked references.
 
 If these files do not exist, proceed silently. The domain-modeling skill creates them lazily when terms or decisions are resolved.
 
 ## File structure
 
-This is a single-context repo:
+This is a single-context design repository. Go implementation code lives in
+`reinaldoborges/rff-go`.
 
 ```text
 /
 ├── GLOSSARY.md
-├── docs/adr/
-└── src/
+└── docs/
+    ├── architecture.md
+    ├── architecture/
+    ├── agents/
+    ├── contracts/
+    └── adr/
 ```
 
 ## Use the glossary's vocabulary
