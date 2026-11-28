@@ -22,6 +22,9 @@ The persisted processing of one accepted request to move an entity from its comm
 **Integrity finding**:
 A durable report that persisted runtime data is unreadable or inconsistent and needs investigation or correction. Unavailable pinned behavior alone is a compatibility issue, not an integrity finding.
 
+**Quarantine**:
+The isolation of runtime work that cannot be trusted because its durable data or dependencies are unreadable or inconsistent. Dependent operations remain blocked until an authorized resolution.
+
 **Continuation**:
 The application-directed advance of a workflow from a committed state without waiting for an external decision.
 
